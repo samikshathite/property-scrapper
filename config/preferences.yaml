@@ -1,0 +1,39 @@
+user:
+  name: "Samiksha"
+  emails:
+    - "samikshapthite@gmail.com"
+    - "vm22345@gmail.com"
+
+search:
+  city: "Thane"
+  localities:
+    - "Majiwada"
+    - "Panchpakhadi"
+    - "Pokhran Road No 1"
+    - "Pokhran Road No 2"
+    - "Upvan"
+    - "Vasant Vihar"
+    - "Saket"
+    - "Wagale Estate"
+    - "Shree Nagar"
+  exclude_localities:
+    - "Ghodbunder Road"
+
+  # Budget in lakhs (INR)
+  budget:
+    min: 90
+    max: 110
+
+  # ready_to_move | under_construction | both
+  property_type: "both"
+
+  # Area in square feet
+  area_sqft:
+    min: 500
+    max: 2000
+
+  # Leave empty [] to match any BHK
+  bhk: [1, 2, 3]
+
+  # For under-construction: skip if possession is after this year
+  possession_by_year: 2027

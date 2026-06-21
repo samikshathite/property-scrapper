@@ -1,0 +1,21 @@
+schedule:
+  run_at: "08:00"      # Daily run time in IST (24hr format)
+  timezone: "Asia/Kolkata"
+
+email:
+  sender_env: "GMAIL_ADDRESS"          # env var name holding your Gmail address
+  app_password_env: "GMAIL_APP_PASSWORD"  # env var name holding Gmail app password
+
+scraping:
+  headless: true
+  slow_mo_ms: 50              # Milliseconds between Playwright actions (human-like)
+  delay_between_pages: 4      # Seconds to wait between page requests
+  page_load_timeout: 45       # Seconds to wait for page load
+  max_retries: 3
+
+storage:
+  db_path: "data/properties.db"
+
+logging:
+  level: "INFO"
+  file: "logs/property_alert.log"
